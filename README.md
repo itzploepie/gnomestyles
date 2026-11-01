@@ -5,7 +5,7 @@ Dash to panel, Arcmenu, DING, Chromaleon, Vitals
 ```
 
 git clone https://github.com/itzploepie/gnomestyles.git
-cd testextensions
+cd gnomestyles
 chmod +x setup.sh
 ./setup.sh
 ```
