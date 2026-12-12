@@ -1,5 +1,0 @@
-[Desktop Entry]
-Type=application
-Name=DTP conf
-Exec=sh -c "~/dtp-monitors/dtp-monitors.py"
-Terminal=false

@@ -1,10 +1,9 @@
-script to first debloat gnome, and install a few nice extensions. It includes:
-Dash to panel, Arcmenu, DING, Chromaleon, Vitals
+script to first remove unneeded gnome apps, and then give it a windows 11 feel
 
 <b>Installation steps</b>
 ```
 
-git clone https://github.com/itzploepie/gnomestyles.git
+git clone https://github.com/itzploepie/gnomestyles/tree/test.git
 cd gnomestyles
 chmod +x setup.sh
 ./setup.sh

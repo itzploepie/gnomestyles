@@ -9,9 +9,6 @@ icon-size-misc=-1
 icon-size-shortcuts=-1
 menu-button-icon='resource:///org/gnome/shell/extensions/arcmenu/icons/scalable/actions/distro-fedora-symbolic.svg'
 menu-layout='11'
-pinned-apps=[{'id': 'firefox.desktop'}, {'id': 'org.gnome.Settings.desktop'}, {'id': 'org.gnome.Nautilus.desktop'}, {'id': 'net.nokyan.Resources.desktop'}, {'id': 'com.mattjakeman.ExtensionManager.desktop'}]
-prefs-visible-page=0
-recently-installed-apps=['org.gnome.Music.desktop']
 runner-hotkey=['<Super>r']
 runner-hotkey-open-primary-monitor=false
 runner-hotkey-overlay-key-enabled=false
@@ -20,7 +17,6 @@ update-notifier-project-version=74
 
 [chromaleon]
 custom-color=false
-recolor-apps=true
 recolor-folders=true
 user-themes-warning=false
 
@@ -32,7 +28,6 @@ disable-down-arrow=true
 next-history-clear=-1
 pinned-on-bottom=true
 show-edit-button=false
-show-tag-button=false
 
 [dash-to-panel]
 animate-appicon-hover-animation-extent={'RIPPLE': 4, 'PLANK': 4, 'SIMPLE': 1}
