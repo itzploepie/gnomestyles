@@ -7,7 +7,7 @@ gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'
 # configure gnome packages
 sudo dnf remove gnome-tour gnome-font-viewer gnome-characters gnome-boxes gnome-maps gnome-help gnome-system-monitor libreoffice-core mediawriter simple-scan malcontent-control
 sudo dnf copr enable atim/resources
-sudo dnf install python3 fastfetch gnome-tweaks gnome-extensions-app resources
+sudo dnf install python3 gnome-tweaks gnome-extensions-app resources
 sudo dnf autoremove
 sudo dnf update
 
