@@ -3,7 +3,7 @@ script to first remove unneeded gnome apps, and then give it a windows 11 feel
 <b>Installation steps</b>
 ```
 
-git clone https://github.com/itzploepie/gnomestyles/tree/test.git
+git clone https://github.com/itzploepie/gnomestyles.git
 cd gnomestyles
 chmod +x setup.sh
 ./setup.sh
